@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEKE HAIR BEAUTY</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#0f8fa6,#ff4da6,#ffcc00);
+color:#333;
+}
+
+header{
+text-align:center;
+padding:50px 20px;
+color:white;
+}
+
+header img{
+width:120px;
+margin-bottom:15px;
+}
+
+h1{
+font-size:40px;
+margin:0;
+}
+
+.section{
+padding:50px 20px;
+text-align:center;
+background:white;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:#f9f9f9;
+width:260px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h3{
+color:#0f8fa6;
+}
+
+.button{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:#ff4da6;
+color:white;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+}
+
+.button:hover{
+background:#0f8fa6;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png" alt="KEKE HAIR BEAUTY Logo">
+<h1>KEKE HAIR BEAUTY</h1>
+<p>Produits professionnels pour des cheveux forts & brillants ✨</p>
+<a href="https://wa.me/18090000000" class="button">Commander sur WhatsApp</a>
+</header>
+
+<div class="section">
+<h2>Nos Produits</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Shampooing Nourrissant</h3>
+<p>Nettoie en profondeur sans abîmer les cheveux.</p>
+<a href="https://wa.me/18090000000" class="button">Commander</a>
+</div>
+
+<div class="card">
+<h3>Huile Croissance</h3>
+<p>Stimule la pousse et renforce les racines.</p>
+<a href="https://wa.me/18090000000" class="button">Commander</a>
+</div>
+
+<div class="card">
+<h3>Pommade Naturelle</h3>
+<p>Hydrate et protège tous types de cheveux.</p>
+<a href="https://wa.me/18090000000" class="button">Commander</a>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Pourquoi Nous Choisir ?</h2>
+<p>✔ Produits de qualité  
+✔ Résultats visibles  
+✔ Prix abordables  
+✔ Satisfaction garantie</p>
+</div>
+
+<footer>
+<p>Contact WhatsApp: +1 809 000 0000</p>
+<p>© 2026 KEKE HAIR BEAUTY - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
